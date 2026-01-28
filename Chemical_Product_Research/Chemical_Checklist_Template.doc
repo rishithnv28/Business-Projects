@@ -1,0 +1,105 @@
+﻿Chemical Commercial Intelligence Checklist (with Sources)
+1) Basic Information
+    • Chemical Name:
+Sources: Wikipedia (quick), PubChem, supplier product pages (BASF / Dow / local manufacturers), MSDS/SDS
+    • Common Names / Synonyms:
+Sources: PubChem “Synonyms”, Wikipedia, supplier pages, INCI (for cosmetics)
+    • CAS Number:
+Sources: PubChem, ChemSpider, SDS/MSDS, supplier CoA/product spec sheet
+    • Physical Form (liquid/powder/etc.):
+Sources: SDS/MSDS (Section 9), supplier TDS/spec sheet, PubChem
+    • Solubility (water/oils/alcohol):
+Sources: SDS/MSDS (Section 9), PubChem “Solubility”, supplier TDS
+    • Compatibility (general):
+Sources: Formulation guides (for cosmetics), supplier application notes, technical blogs/industry notes, SDS incompatibilities (Section 10)
+
+2) What This Chemical Does
+    • Main function (what job it does):
+Sources: Supplier application page, industry ingredient databases (INCI/cosmetic ingredient sites), PubChem “Use”, Wikipedia
+    • Why companies buy it (business reason):
+Sources: Supplier marketing/application notes, trade/industry articles, product formulation notes, competitor product descriptions
+    • Industries using it:
+Sources: Supplier pages, IndiaMART listings, industry articles, SDS “recommended use”
+    • Finished products it goes into:
+Sources: Supplier application notes, “used in” sections on ingredient sites, product pages of brands (for additives)
+
+3) Market & Demand
+    • Is demand stable or changing?:
+Sources: Google News trends, industry association reports, “market report summary” pages, ITC Trade Map/UN Comtrade (HS code category-level)
+    • Are there substitutes?:
+Sources: “alternatives to ___” searches, formulation forums, supplier comparison notes, industry blogs, market reports
+    • Can buyers easily switch suppliers?:
+Sources: Common sense + clues from: purity/grade sensitivity, certifications needed, regulated industry (pharma/cosmetics), forum discussions
+    • Common or specialty chemical?:
+Sources: IndiaMART (many sellers = more commodity), number of global producers, market report descriptions, supplier positioning
+
+4) Supply & Manufacturing
+    • Main producing countries:
+Sources: “top manufacturers of ___”, trade portals, company manufacturing locations, ITC Trade Map/UN Comtrade (exporting countries by HS category)
+    • Is supply stable?:
+Sources: news about plant shutdowns, shipping disruptions, regulatory bans, commodity price disruptions, supplier lead times
+    • Major supply risks:
+Sources: SDS hazards + transport limits, regulatory changes, geopolitical dependence (single-country supply), market news
+    • Typical lead time:
+Sources: Supplier quotations, distributor listings, logistics providers, trade forums (or ask 2–3 suppliers for lead-time)
+
+5) Pricing & Business Value
+    • What affects price?:
+Sources: Market report summaries, supplier notes, commodity linkages (oil-based inputs), shipping + currency discussion, industry blogs
+    • Pricing stable or volatile?:
+Sources: Compare IndiaMART price range over time, historical quotes from suppliers, news about raw material changes, market report summaries
+    • Margin low/medium/high?:
+Sources: Commodity vs specialty classification, number of sellers, value-add requirements (certification/COA), your dad’s experience
+    • Bulk or specialty?:
+Sources: Packaging formats (drums/IBC = bulk), typical usage in formulations (low dose specialty), supplier positioning
+
+6) Logistics & Safety
+    • How is it transported?:
+Sources: SDS Section 14 (Transport info), UN number (if any), supplier packaging options, logistics company guidelines
+    • Storage requirements:
+Sources: SDS Section 7 (Handling & storage), supplier TDS
+    • Shelf life:
+Sources: Supplier TDS/spec sheet, CoA, product label notes
+    • Hazard level:
+Sources: SDS Sections 2/11/12, GHS classification, transport class (Section 14)
+
+7) Compliance & Regulations
+    • MSDS/SDS available?:
+Sources: Supplier website downloads, distributor listings, Google “___ SDS pdf”
+    • Import/export restrictions?:
+Sources: Country customs/HS code rules, “restricted chemicals list” by country, DGFT (India), EU REACH notes (for EU), simple Google checks
+    • Special certifications?:
+Sources: Industry-dependent:
+        ◦ Pharma: GMP/DMF clues
+        ◦ Cosmetics: INCI listing, allergen rules
+        ◦ Food: FCC/food-grade specs
+Check supplier compliance docs + COA
+
+8) Simple Business Risks
+    • Supply risk (L/M/H):
+Sources: # of producer countries, supplier concentration, recent news disruptions, lead-time variability
+    • Regulatory risk (L/M/H):
+Sources: REACH/industry restrictions, regulated end-use (pharma/cosmetics), SDS hazard level
+    • Logistics risk (L/M/H):
+Sources: Hazard class/transport restrictions, storage sensitivity, shelf life, temperature requirements
+
+9) Simple Business Analysis
+    • Buyer price sensitivity (L/M/H):
+Sources: commodity vs specialty, number of suppliers, end-industry (price-driven vs compliance-driven)
+    • Buyer switching difficulty (L/M/H):
+Sources: certifications needed, testing/approval cycles, formulation lock-in, regulated usage
+    • Overall attractiveness (L/M/H):
+Based on: demand stability + margin + manageable risk + ease of selling
+
+10) Final Decision
+    • Should we trade this chemical? (Yes/No):
+Based on: attractiveness + risk + ability to source + buyer availability
+    • Best regions to sell:
+Sources: demand markets from industry use + trade data (ITC/Comtrade by HS category), where end-industry is strong
+    • Best buyer type:
+Sources: end-use industries + typical applications (from supplier notes)
+    • Best selling angle:
+Sources: what buyers value most (price vs compliance vs reliability vs logistics)
+    • Things to be careful about:
+Sources: compliance flags, transport hazards, shelf-life, single-supplier risk, payment risk
+
